@@ -15,4 +15,4 @@
 	-Email confirmation and security verification
 	-Editing the posts
 
--Concluded meeting with the understanding that everyone who has not yet done a pull request & accepting a pull request should make their first github as soon as possible.
+-Concluded meeting with the understanding that everyone who has not yet done a pull request & accepting a pull request should make their first GitHub as soon as possible.
