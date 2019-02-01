@@ -7,6 +7,7 @@ _-All members are present_
 -Delete/edit is not needed
 
 --------------------------**Meeting Start**------------------
+
 Mugisha: Focus on creating account
 
 Zohal: Call a vote to change Quack to Quacker - 2nd by Neeham
