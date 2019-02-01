@@ -5,6 +5,7 @@ _-All members are present_
 -full or almost full on our sprint one evaluation - good job!
 -Keep functions basic
 -Delete/edit is not needed
+
 --------------------------**Meeting Start**------------------
 Mugisha: Focus on creating account
 
