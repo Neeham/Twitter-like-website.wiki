@@ -1,9 +1,11 @@
 Meeting minutes:   
 Note-Taker: Marc-Andre
+
 Present: Neeham, Hassan, Mugisha, Loujane, Zohal, Amanda 
 
 
 **T-A Notes for sprint 2**
+
 1 core feature working and demo for next week (bring laptop)
 
 Story description points with risk levels and priorities
