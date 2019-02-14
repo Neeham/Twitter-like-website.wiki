@@ -4,7 +4,7 @@ Note-taker: Amanda
 
 All team members are present
 
---------------------------------------------------------_Meeting Begins at 7:00 pm_-----------------------------------------------------
+-----------------------------------------_Meeting Begins at 7:00 pm_------------------------------------
 
 **Discussed what was left for Sprint 2**
 
@@ -44,6 +44,6 @@ Concluded that feature will require both front end and back end therefore we wil
 
 All team members agree
 
--------------------------------------------------------_Meeting Concludes around 7:40 pm_---------------------------------------------------
+----------------------------------------_Meeting Concludes around 7:40 pm_----------------------------------------
   
 
