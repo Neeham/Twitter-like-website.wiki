@@ -42,8 +42,8 @@ Concluded that feature will require both front end and back end therefore we wil
 * Back end: design the table relations in the database for the 'Like' feature and begin development on the 'Follow' and 'Like' features
 * Demonstrate how the FTP is established to remaining team members (able to test code in real-time with database)
 
-All team members agree
+All team members agree ☺
 
-----------------------------------------_Meeting Concludes around 7:40 pm_---------------------------------
+----------------------------------------_Meeting Concludes around 7:40 pm_--------------------------------
   
 
