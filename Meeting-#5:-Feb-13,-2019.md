@@ -6,13 +6,13 @@ All team members are present
 
 -----------------------------------------_Meeting Begins at 7:00 pm_------------------------------------
 
-**Discussed what was left for Sprint 2**
+**Sprint 2 - Remaining Work**
 
 Reviewed grading scheme
 
 Concluded that tasks were complete 
 
-**Sprint 3 Planning**
+**Sprint 3 - Planning**
 
 **Broke down team into smaller groups for development**
 
