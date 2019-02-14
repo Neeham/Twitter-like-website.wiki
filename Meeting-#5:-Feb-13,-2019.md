@@ -44,6 +44,6 @@ Concluded that feature will require both front end and back end therefore we wil
 
 All team members agree
 
-----------------------------------------_Meeting Concludes around 7:40 pm_----------------------------------------
+----------------------------------------_Meeting Concludes around 7:40 pm_---------------------------------
   
 
