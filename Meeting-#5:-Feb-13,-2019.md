@@ -32,7 +32,8 @@ _Amanda, Mugisha, Neeham (Back end)_
 
 Neeham: proposed email verification
 
-Team discussed if feature will permit new verification if the email address is updated (conclusion: yes)
+Team discussed if the feature will permit new verification when the user's email address is updated                         
+(conclusion: yes)
 
 Concluded that feature will require both front end and back end therefore we will keep it into consideration 
 
