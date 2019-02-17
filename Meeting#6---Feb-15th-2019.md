@@ -1,4 +1,5 @@
 Meeting Feb 15th 2019
+
 Present:  Marc Neeham, Amanda,LouJane, Hassam, Ousamma, Zohal, Mugisha
 
 Marc - Had difficulty with github and branching, with help from group issues were resolved but changes had to be dropped because branches were too far out of date.
