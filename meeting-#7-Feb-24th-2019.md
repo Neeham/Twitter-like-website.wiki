@@ -27,4 +27,5 @@ Present: Neeham, Hassan, Mugisha, Marc, Amanda, Zohal
 * -comments on code can be general, no need for line by line
 
 All team members agree ☺
+
 -------------------------------Meeting concludes at 19H32----------------------------------
