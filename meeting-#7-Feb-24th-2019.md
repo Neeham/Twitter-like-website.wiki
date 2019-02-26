@@ -6,7 +6,7 @@ Note-Taker: Zohal
 
 Present: Neeham, Hassan, Mugisha, Marc, Amanda, Zohal
 
--------------------------------Meeting Begins at 19H12----------------------------------
+-------------------------Meeting Begins at 19H12-----------------------------
 
 **Done for sprint 3:**
 * -setting up Travis and making sure it works
@@ -28,4 +28,4 @@ Present: Neeham, Hassan, Mugisha, Marc, Amanda, Zohal
 
 All team members agree ☺
 
--------------------------------Meeting concludes at 19H32----------------------------------
+-------------------------Meeting concludes at 19H32----------------------------
