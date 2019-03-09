@@ -18,7 +18,8 @@
 * Question: Weakest part of the project?
 * -Focus on travis CI (20 cases)
 
- ------------**Post-Evaluation Meeting**
+ ------------------------------------
+**Post-Evaluation Meeting**
 
 * No more new features, close extra feature issues
 * Documentation- better to get ahead, incremental changes to improve 
